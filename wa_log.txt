@@ -1,0 +1,14 @@
+Target: 628158899984
+Pesan: Selamat anda telah dikirim dengan identitas:
+Nama: AULIA PUTRI PARAMITHA
+Jabatan: PENGACARA
+Alamat: jl.mangga ponorogo
+Gaji: Rp 40.000.000
+Nomor Telepon: 08158899984
+Nama Perusahaan: Departemen hukum international
+Direktur: pak.faqihudin
+HTTP Code: 200
+Response: {"detail":"success! message in queue","id":["122251962"],"process":"pending","quota":{"6282221711624":{"details":"deduced from total quota","quota":992,"remaining":991,"used":1}},"requestid":107147812,"status":true,"target":["628158899984"]}
+Error: 
+
+-----------------
